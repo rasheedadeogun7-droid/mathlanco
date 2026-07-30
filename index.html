@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mathlanco Building & Survey Company</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+color:#333;
+background:#fff;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#0b1f33;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#FFD54F;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#FFD54F;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("building.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+}
+
+.buttons{
+margin-top:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+margin:10px;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+transition:.3s;
+}
+
+.primary{
+background:#FFD54F;
+color:#000;
+}
+
+.secondary{
+border:2px solid white;
+color:white;
+}
+
+.primary:hover{
+background:#f4c20d;
+}
+
+.secondary:hover{
+background:white;
+color:#000;
+}
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:36px;
+margin-bottom:20px;
+color:#0b1f33;
+}
+
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.about p{
+line-height:1.8;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+transition:.3s;
+background:white;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0b1f33;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.projects img{
+width:100%;
+border-radius:10px;
+}
+
+.contact{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+}
+
+form input,
+form textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+form button{
+background:#0b1f33;
+color:white;
+padding:15px 30px;
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+footer{
+background:#0b1f33;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:10px;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:17px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">MATHLANCO</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Building Excellence.<br>Surveying with Precision.</h1>
+
+<p>
+Mathlanco Building & Survey Company delivers quality construction,
+land surveying, architectural support and project management across Nigeria.
+</p>
+
+<div class="buttons">
+
+<a href="#contact" class="btn primary">Request a Quote</a>
+
+<a href="#projects" class="btn secondary">View Projects</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Us</h2>
+
+<div class="about">
+
+<img src="building.jpg" alt="Mathlanco Project">
+
+<div>
+
+<p>
+Mathlanco Building & Survey Company is committed to delivering
+high-quality construction and professional surveying services.
+Our experienced team combines innovation, accuracy and excellence
+to create durable structures and reliable land solutions for
+homes, businesses and commercial developments.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>🏗 Building Construction</h3>
+<p>Residential and commercial building projects.</p>
+</div>
+
+<div class="card">
+<h3>📐 Land Surveying</h3>
+<p>Accurate land measurement and boundary surveys.</p>
+</div>
+
+<div class="card">
+<h3>🏛 Architectural Design</h3>
+<p>Modern and functional building designs.</p>
+</div>
+
+<div class="card">
+<h3>📊 Quantity Surveying</h3>
+<p>Cost estimation and project budgeting.</p>
+</div>
+
+<div class="card">
+<h3>🧱 Renovation</h3>
+<p>Upgrading existing buildings with quality finishing.</p>
+</div>
+
+<div class="card">
+<h3>📋 Project Management</h3>
+<p>Professional supervision from start to finish.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Featured Project</h2>
+
+<div class="projects">
+
+<img src="building.jpg" alt="Project">
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact">
+
+<div>
+
+<h3>Mathlanco Building & Survey Company</h3>
+
+<p>📍 Office Address</p>
+
+<p>📞 +234 XXX XXX XXXX</p>
+
+<p>📧 info@mathlanco.com</p>
+
+<p>Working Hours:<br>Monday – Saturday<br>8:00 AM – 6:00 PM</p>
+
+</div>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Mathlanco Building & Survey Company. All Rights Reserved.
+
+</footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mathlanco Building & Survey Company</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+color:#333;
+background:#fff;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#0b1f33;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#FFD54F;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#FFD54F;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("building.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+}
+
+.buttons{
+margin-top:35px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+margin:10px;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+transition:.3s;
+}
+
+.primary{
+background:#FFD54F;
+color:#000;
+}
+
+.secondary{
+border:2px solid white;
+color:white;
+}
+
+.primary:hover{
+background:#f4c20d;
+}
+
+.secondary:hover{
+background:white;
+color:#000;
+}
+
+section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:36px;
+margin-bottom:20px;
+color:#0b1f33;
+}
+
+.about{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+}
+
+.about p{
+line-height:1.8;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+transition:.3s;
+background:white;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#0b1f33;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.projects img{
+width:100%;
+border-radius:10px;
+}
+
+.contact{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+}
+
+form input,
+form textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+form button{
+background:#0b1f33;
+color:white;
+padding:15px 30px;
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+footer{
+background:#0b1f33;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:10px;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:17px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">MATHLANCO</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Building Excellence.<br>Surveying with Precision.</h1>
+
+<p>
+Mathlanco Building & Survey Company delivers quality construction,
+land surveying, architectural support and project management across Nigeria.
+</p>
+
+<div class="buttons">
+
+<a href="#contact" class="btn primary">Request a Quote</a>
+
+<a href="#projects" class="btn secondary">View Projects</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Us</h2>
+
+<div class="about">
+
+<img src="building.jpg" alt="Mathlanco Project">
+
+<div>
+
+<p>
+Mathlanco Building & Survey Company is committed to delivering
+high-quality construction and professional surveying services.
+Our experienced team combines innovation, accuracy and excellence
+to create durable structures and reliable land solutions for
+homes, businesses and commercial developments.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>🏗 Building Construction</h3>
+<p>Residential and commercial building projects.</p>
+</div>
+
+<div class="card">
+<h3>📐 Land Surveying</h3>
+<p>Accurate land measurement and boundary surveys.</p>
+</div>
+
+<div class="card">
+<h3>🏛 Architectural Design</h3>
+<p>Modern and functional building designs.</p>
+</div>
+
+<div class="card">
+<h3>📊 Quantity Surveying</h3>
+<p>Cost estimation and project budgeting.</p>
+</div>
+
+<div class="card">
+<h3>🧱 Renovation</h3>
+<p>Upgrading existing buildings with quality finishing.</p>
+</div>
+
+<div class="card">
+<h3>📋 Project Management</h3>
+<p>Professional supervision from start to finish.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Featured Project</h2>
+
+<div class="projects">
+
+<img src="building.jpg" alt="Project">
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Us</h2>
+
+<div class="contact">
+
+<div>
+
+<h3>Mathlanco Building & Survey Company</h3>
+
+<p>📍 Office Address</p>
+
+<p>📞 +234 XXX XXX XXXX</p>
+
+<p>📧 info@mathlanco.com</p>
+
+<p>Working Hours:<br>Monday – Saturday<br>8:00 AM – 6:00 PM</p>
+
+</div>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Mathlanco Building & Survey Company. All Rights Reserved.
+
+</footer>
+
+</body>
+</html>
